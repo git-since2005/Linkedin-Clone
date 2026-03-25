@@ -99,11 +99,6 @@ npm run server
 cd client && npm run dev
 ```
 
-### 5. Access the Application
-
-- Frontend: http://localhost:3000
-- Backend API: http://localhost:5000
-
 ## 📁 Project Structure
 
 ```
